@@ -58,6 +58,9 @@ local.properties
 *.hprof
 .cxx/
 
+# Firebase config (contains API keys) - use google-services.example.json as a template
+android/app/google-services.json
+
 # ===========================================
 # NODE / JAVASCRIPT
 # ===========================================
